@@ -1,6 +1,6 @@
 # Paradise Nursery
 
-A responsive houseplant shop created with React, Redux Toolkit, and React Router. Browse 18 houseplants across three collections, add plants to a cart, adjust quantities, remove items, and review the order total.
+А responsive houseplant shop created with React, Redux Toolkit, and React Router. Browse 18 houseplants across three collections, add plants to a cart, adjust quantities, remove items, and review the order total.
 
 ## Run locally
 
